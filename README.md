@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0189-rotate-array](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0240-search-a-2d-matrix-ii) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0344-reverse-string) |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0258-add-digits) |
