@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0263-ugly-number) |
 | [0412-fizz-buzz](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0509-fibonacci-number) |
