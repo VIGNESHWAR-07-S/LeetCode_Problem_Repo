@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [2942-find-words-containing-character](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/2942-find-words-containing-character) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/2409-count-days-spent-together) |
+| [2942-find-words-containing-character](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/2942-find-words-containing-character) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Math
 |  |
