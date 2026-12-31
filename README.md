@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0035-search-insert-position) |
+| [0045-jump-game-ii](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0074-search-a-2d-matrix) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0045-jump-game-ii) |
 | [0561-array-partition](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0561-array-partition) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/3723-maximize-sum-of-squares-of-digits) |
@@ -274,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0045-jump-game-ii) |
 | [0070-climbing-stairs](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/VIGNESHWAR-07-S/LeetCode_Problem_Repo/tree/master/0509-fibonacci-number) |
