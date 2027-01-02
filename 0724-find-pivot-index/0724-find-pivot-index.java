@@ -5,7 +5,6 @@ class Solution {
             s=s+nums[i];
         }
         int l=0;
-
         for(int i=0;i<nums.length;i++){
             int r = s- l - nums[i];
             if(r==l){
@@ -13,7 +12,6 @@ class Solution {
             }
             l=l+nums[i];
         }
-
         return -1;
 
     }
